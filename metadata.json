@@ -1,0 +1,6 @@
+{
+  "name": "Onboard 1.0",
+  "description": "Marketing, registration, and private admin portal for the Onboard 1.0 teen AI bootcamp in Makurdi, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Premium Glowing Theme Palette (Dark variant of the flyer colors) */
+  --color-brand-bg: #090611;       /* Deep dark violet-black */
+  --color-brand-card: #120E22;     /* Dark violet-zinc card base */
+  --color-brand-card-light: #1D1735; /* Lighter violet-zinc for highlight cards */
+  --color-purple-primary: #9E7AFF;  /* Bright glowing violet */
+  --color-purple-deep: #6D3AE0;     /* Rich deep violet */
+  --color-orange-accent: #FF8533;   /* Glowing accent orange */
+  --color-gold-accent: #FFCA40;     /* Rich glowing gold */
+  
+  --color-ink-light: #F4F2F7;       /* High-contrast body text */
+  --color-ink-soft: #A39EBA;        /* Soft readability secondary text */
+  --color-ink-muted: #6E6885;       /* Subdued metadata text */
+}
+
+/* Custom glow animations and scroll behaviors */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-brand-bg);
+  color: var(--color-ink-light);
+}
+
+::selection {
+  background-color: rgba(158, 122, 255, 0.3);
+  color: #FFFFFF;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #090611;
+}
+::-webkit-scrollbar-thumb {
+  background: #1D1735;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2D2452;
+}
